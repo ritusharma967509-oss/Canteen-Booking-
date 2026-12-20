@@ -1,0 +1,540 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Canteen Pre-Booking</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Canteen Favicon -->
+   <!-- Canteen Favicon -->
+<link rel="icon" type="image/svg+xml" href="images/canteen.logo.svg">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i>
+            <h2>Canteen</h2>
+        </div>
+
+        <nav>
+            <a href="#student-registration">Login</a>
+            <a href="#menu">Menu</a>
+            <a href="#slot-booking">Slot</a>
+            <a href="#payment">Payment</a>
+            <a href="#token">Token</a>
+            <a href="#order-details">My Orders</a>
+            <a href="#staff">Staff</a>
+            <a href="#dashboard">Dashboard</a>
+        </nav>
+
+        <button id="themeBtn" type="button">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>Fresh Food, Zero Waiting!</h1>
+
+            <p>
+                Pre-book your favourite food and enjoy your break.
+            </p>
+
+            <button id="orderNow" type="button">Order Now</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Search Section -->
+    <section class="search-section">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search your favourite food..."
+        >
+
+    </section>
+
+
+    <!-- Category Section -->
+    <section class="category">
+
+        <button class="filterBtn" data-category="all">All</button>
+        <button class="filterBtn" data-category="chips">Chips</button>
+        <button class="filterBtn" data-category="samosa">Samosa</button>
+        <button class="filterBtn" data-category="veg-patties">Veg Patties</button>
+        <button class="filterBtn" data-category="bread-pakora">Bread Pakora</button>
+        <button class="filterBtn" data-category="veg-sandwich">Veg Sandwich</button>
+        <button class="filterBtn" data-category="burger">Burger</button>
+        <button class="filterBtn" data-category="chowmein">Chowmein</button>
+        <button class="filterBtn" data-category="veg-momos">Veg Momos</button>
+        <button class="filterBtn" data-category="bread-pizza">Bread Pizza</button>
+        <button class="filterBtn" data-category="masala-maggi">Masala Maggi</button>
+
+    </section>
+
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+
+        <h2>Our Menu</h2>
+
+        <div class="product-container">
+
+            <!-- Card 1 -->
+            <div class="card" data-category="chips" data-price="20">
+
+                <img src="images/chips.png" alt="Chips">
+
+                <h3>Chips</h3>
+
+                <p>
+                    Crispy and crunchy potato chips, perfect for a quick
+                    snack during college breaks. Enjoy their delicious
+                    salty taste anytime.
+                </p>
+
+                <h4>₹20</h4>
+
+                <button class="addcart" type="button">Add to Cart</button>
+
+            </div>
+
+
+            <!-- Card 2 -->
+            <div class="card" data-category="samosa" data-price="15">
+
+                <img src="images/samosa.png" alt="Samosa">
+
+                <h3>Samosa</h3>
+
+                <p>
+                    A crispy golden pastry filled with spicy and delicious
+                    potato stuffing. Best served hot with green or
+                    tamarind chutney.
+                </p>
+
+                <h4>₹15</h4>
+
+                <button class="addcart" type="button">Add to Cart</button>
+
+            </div>
+
+
+            <!-- Card 3 -->
+            <div class="card" data-category="veg-patties" data-price="20">
+
+                <img src="images/veg patties.png" alt="Veg Patties">
+
+                <h3>Veg Patties</h3>
+
+                <p>
+                    Fresh and flaky pastry filled with tasty vegetable
+                    stuffing. A perfect evening snack to enjoy with
+                    tea or coffee.
+                </p>
+
+                <h4>₹20</h4>
+
+                <button class="addcart" type="button">Add to Cart</button>
+
+            </div>
+
+
+            <!-- Card 4 -->
+            <div class="card" data-category="burger" data-price="40">
+
+                <img src="images/burger.png" alt="Burger">
+
+                <h3>Burger</h3>
+
+                <p>
+                    A soft bun filled with a crispy vegetable patty,
+                    fresh veggies and creamy sauces. A delicious option
+                    to satisfy your hunger.
+                </p>
+
+                <h4>₹40</h4>
+
+                <button class="addcart" type="button">Add to Cart</button>
+
+            </div>
+
+
+            <!-- Card 5 -->
+            <div class="card" data-category="chowmein" data-price="40">
+
+                <img src="images/chowmein.png" alt="Chowmein">
+
+                <h3>Chowmein</h3>
+
+                <p>
+                    Delicious noodles tossed with fresh vegetables,
+                    sauces and aromatic spices. A perfect choice for
+                    students who love spicy food.
+                </p>
+
+                <h4>₹40</h4>
+
+                <button class="addcart" type="button">Add to Cart</button>
+
+            </div>
+
+
+            <!-- Card 6 -->
+            <div class="card" data-category="veg-momos" data-price="40">
+
+                <img src="images/momos.png" alt="Veg Momos">
+
+                <h3>Veg Momos</h3>
+
+                <p>
+                    Soft and juicy dumplings filled with finely chopped
+                    vegetables. Served with spicy red chutney for an
+                    extra flavourful experience.
+                </p>
+
+                <h4>₹40</h4>
+
+                <button class="addcart" type="button">Add to Cart</button>
+
+            </div>
+
+
+            <!-- Card 7 -->
+            <div class="card" data-category="bread-pizza" data-price="50">
+
+                <img src="images/bread pizza.png" alt="Bread Pizza">
+
+                <h3>Bread Pizza</h3>
+
+                <p>
+                    A tasty pizza-style snack prepared with bread,
+                    vegetables, pizza sauce and melted cheese.
+                    Perfect for a quick cheesy treat.
+                </p>
+
+                <h4>₹50</h4>
+
+                <button class="addcart" type="button">Add to Cart</button>
+
+            </div>
+
+
+            <!-- Card 8 -->
+            <div class="card" data-category="masala-maggi" data-price="30">
+
+                <img src="images/maggie.png" alt="Masala Maggi">
+
+                <h3>Masala Maggi</h3>
+
+                <p>
+                    Hot and delicious noodles cooked with special
+                    masala and fresh vegetables. A favourite quick
+                    meal for college students.
+                </p>
+
+                <h4>₹30</h4>
+
+                <button class="addcart" type="button">Add to Cart</button>
+
+            </div>
+
+
+            <!-- Card 9 -->
+            <div class="card" data-category="bread-pakora" data-price="20">
+
+                <img src="images/bread pakoda.png" alt="Bread Pakora">
+
+                <h3>Bread Pakora</h3>
+
+                <p>
+                    A crispy fried bread snack stuffed with spicy
+                    potato filling. Delicious, filling and perfect
+                    for a quick college break.
+                </p>
+
+                <h4>₹20</h4>
+
+                <button class="addcart" type="button">Add to Cart</button>
+
+            </div>
+
+
+            <!-- Card 10 -->
+            <div class="card" data-category="veg-sandwich" data-price="40">
+
+                <img src="images/veg sandwich.png" alt="Veg Sandwich">
+
+                <h3>Veg Sandwich</h3>
+
+                <p>
+                    A fresh and tasty sandwich loaded with vegetables,
+                    sauces and delicious spices. A light and healthy
+                    option for students.
+                </p>
+
+                <h4>₹40</h4>
+
+                <button class="addcart" type="button">Add to Cart</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Student Registration Section -->
+    <section id="student-registration" class="student-registration">
+
+        <h2>Student Registration</h2>
+
+        <form id="studentForm">
+
+            <label for="studentName">Full Name</label>
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Enter your full name"
+                required
+            >
+
+            <label for="rollNumber">Student ID / Roll Number</label>
+            <input
+                type="text"
+                id="rollNumber"
+                placeholder="Enter your roll number"
+                required
+            >
+
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="phone">Mobile Number</label>
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter your mobile number"
+                required
+            >
+
+            <label for="department">Department</label>
+            <input
+                type="text"
+                id="department"
+                placeholder="Enter your department"
+                required
+            >
+
+            <label for="semester">Year / Semester</label>
+            <select id="semester" required>
+                <option value="">Select Year / Semester</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+
+            <button type="submit" id="registerBtn">
+                Continue to Order
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Order Details / Shopping Cart Section -->
+    <section id="order-details" class="order-details">
+
+        <h2>Order Details</h2>
+
+        <div class="cart" id="cart">
+
+            <h3>Shopping Cart</h3>
+
+            <div id="cartItems">
+
+                <p class="empty-cart">
+                    Your cart is empty. Please select food from our menu.
+                </p>
+
+            </div>
+
+            <div class="cart-total">
+
+                <h3>
+                    Total Amount: ₹<span id="total">0</span>
+                </h3>
+
+            </div>
+
+        </div>
+
+        <button id="continueSlot" type="button">
+            Continue to Slot Booking
+        </button>
+
+    </section>
+
+
+    <!-- Slot Booking Section -->
+    <section id="slot-booking" class="slot-booking">
+
+        <h2>Slot Booking</h2>
+
+        <form id="slotForm">
+
+            <label for="pickupDate">Pickup Date</label>
+
+            <input
+                type="date"
+                id="pickupDate"
+                required
+            >
+
+            <label for="pickupTime">Select Pickup Time Slot</label>
+
+            <select id="pickupTime" required>
+
+                <option value="">Choose Time Slot</option>
+                <option>10:00 AM - 10:30 AM</option>
+                <option>10:30 AM - 11:00 AM</option>
+                <option>11:00 AM - 11:30 AM</option>
+                <option>11:30 AM - 12:00 PM</option>
+                <option>12:00 PM - 12:30 PM</option>
+                <option>12:30 PM - 01:00 PM</option>
+                <option>01:00 PM - 01:30 PM</option>
+                <option>01:30 PM - 02:00 PM</option>
+
+            </select>
+
+            <button type="submit">
+                Continue to Payment
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Payment Section -->
+    <section id="payment" class="payment">
+
+        <h2>Payment System</h2>
+
+        <form id="paymentForm">
+
+            <h3>Select Payment Method</h3>
+
+            <label>
+                <input
+                    type="radio"
+                    name="paymentMethod"
+                    value="UPI"
+                    required
+                >
+                UPI Payment
+            </label>
+
+            <label>
+                <input
+                    type="radio"
+                    name="paymentMethod"
+                    value="Cash"
+                >
+                Cash at Canteen
+            </label>
+
+            <label>
+                <input
+                    type="radio"
+                    name="paymentMethod"
+                    value="Card"
+                >
+                Debit / Credit Card
+            </label>
+
+            <button type="submit">
+                Confirm Payment
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Order Confirmation / Token Section -->
+    <section id="token" class="token">
+
+        <h2>Order Confirmation</h2>
+
+        <div class="token-details">
+
+            <h3>Your Order is Confirmed!</h3>
+
+            <p>Thank you for ordering from our canteen.</p>
+
+            <h3>Your Token Number</h3>
+
+            <h1 id="tokenNumber">--</h1>
+
+            <p id="orderStatus">Waiting for order confirmation</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Staff Section -->
+    <section id="staff" class="staff">
+
+        <h2>Staff Panel</h2>
+
+        <p>Staff can manage food orders and update order status.</p>
+
+    </section>
+
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="dashboard">
+
+        <h2>Admin Dashboard</h2>
+
+        <p>Admin can manage menu, students, payments and orders.</p>
+
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
